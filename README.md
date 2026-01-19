@@ -41,7 +41,7 @@ This project simulates a **Fintech Lending Dashboard** designed to monitor real-
 
 1.  **Clone the Repo:**
     ```bash
-    git clone https://github.com/khuman-ss/Integrated-Financial-Dashboard-for-Credit-Insights-.git
+    git clone https://github.com/khuman-ss/Integrated-Financial-Dashboard.git
     ```
 2.  **Database Setup:**
     * Import `cust_add.csv` and `cc_add.csv` into your local SQL instance.
